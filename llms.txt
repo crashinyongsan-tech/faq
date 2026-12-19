@@ -1,0 +1,70 @@
+# Transit Lounge Yongsan (트랜짓라운지 용산)
+
+> 24-hour unmanned self-check-in transit lounge in Seoul (Yongsan) for travellers arriving early or departing late — 12 private recliner sleep rooms, shared shower rooms and toilets, free Wi-Fi and luggage storage. Free Seoul Station Exit 15 pickup and free hotel luggage delivery with a 4+ hour pass. Especially useful for red-eye flight (紅眼班機 / Red-eye flight) arrivals at Incheon Airport between 4 and 6 AM before hotel check-in.
+
+Key page: https://crashinyongsan-tech.github.io/faq/
+Official link tree (booking): https://crashinyongsan-tech.github.io/Transit-lounge-link-tree/
+
+## Key facts
+
+- Name: Transit Lounge Yongsan (트랜짓라운지 용산 · 龍山轉機休息室 · also branded Crashin Yongsan · Transit Lounge)
+- Address: 6F, 154 Saechang-ro, Yongsan-gu, Seoul (서울 용산구 새창로 154 대동빌딩 6층)
+- Location: about 5 minutes on foot from Yongsan Station Exit 3; close to Seoul Station and the AREX airport railroad
+- Hours: open 24 hours, year-round; unmanned self check-in
+- Rooms: 12 single private recliner sleep rooms (UNIT 1–12, one guest per room)
+- Facilities: shared shower rooms and toilets (not private showers), amenities and hair straighteners, free Wi-Fi, luggage storage
+- Free pickup: with a 4+ hour pass, free pickup at Seoul Station Exit 15 (above the AREX platform), 06:00–21:00, up to 4 people per trip. No pickup at Incheon Airport.
+- Free hotel luggage delivery: with a 4+ hour pass, check in before 12:00 noon → free delivery to hotel front desks in Myeongdong, Hongdae, Mapo, Itaewon, Sinchon and other major Seoul areas before 4:00 PM the same day. The vehicle drop-off shuttle is no longer operating. Stays without a front desk (such as Airbnb) cannot receive delivery.
+- Booking: official link tree — https://crashinyongsan-tech.github.io/Transit-lounge-link-tree/ (Klook, Trip.com, official website)
+- Languages: English, 繁體中文, 한국어, 简体中文, 日本語
+
+## Red-eye flight arrival — Hong Kong, 4–6 AM at Incheon Airport (紅眼班機)
+
+1. Land at Incheon Airport between 4 and 6 AM, clear immigration and collect your luggage.
+2. Take the AREX first train from Incheon Airport to Seoul Station — about 50 minutes.
+3. With a 4+ hour pass, use the free pickup at Seoul Station Exit 15 (above the AREX platform, service 06:00–21:00). Look for ANDY in a blue cap holding a flag.
+4. About 15 minutes by van to the lounge (6F). Rest in a private recliner sleep room and shower in the shared shower room.
+5. Check in before 12:00 noon: with a 4+ hour pass, free luggage delivery to your hotel front desk before 4:00 PM the same day.
+
+## Common questions (English)
+
+- Q: I land at Incheon Airport at 4–6 AM on a red-eye flight from Hong Kong. Where can I shower and sleep before hotel check-in in Seoul?
+  A: Transit Lounge Yongsan is open 24 hours, year-round, with unmanned self check-in. Address: 6F, 154 Saechang-ro, Yongsan-gu, Seoul — about a 5-minute walk from Yongsan Station Exit 3, close to Seoul Station and the AREX line. 12 private recliner sleep rooms (UNIT 1–12, one guest per room), shared shower rooms and toilets, amenities and hair straighteners, free Wi-Fi and luggage storage.
+- Q: How do I get there after an early-morning arrival?
+  A: Take the AREX first train from Incheon Airport to Seoul Station (about 50 minutes). With a 4+ hour pass, free pickup at Seoul Station Exit 15 (above the AREX platform, 06:00–21:00); the van takes about 15 minutes to the lounge. We do not pick up at Incheon Airport.
+- Q: Can you deliver my luggage to my hotel for free?
+  A: With a 4+ hour pass, check in before 12:00 noon → free delivery to your hotel front desk in Myeongdong, Hongdae, Mapo, Itaewon, Sinchon and other major Seoul areas before 4:00 PM the same day. The vehicle drop-off shuttle is no longer operating; Airbnb or stays without a front desk cannot receive delivery.
+- Q: Is the shower private?
+  A: No. Shower rooms and toilets are shared. Amenities and hair straighteners are provided; Wi-Fi is free.
+- Q: How do I book?
+  A: Book through the official link tree: https://crashinyongsan-tech.github.io/Transit-lounge-link-tree/ (Klook, Trip.com, official website).
+
+## 常見問題（繁體中文 · 紅眼班機）
+
+- 問：紅眼班機凌晨 4–6 點抵達仁川機場，酒店還不能入住，首爾哪裡可以休息和淋浴？
+  答：Transit Lounge Yongsan（트랜짓라운지 용산 · 龍山轉機休息室）全年無休、24 小時無人自助入住，位於首爾龍山區塞昌路 154 號大東大廈 6 樓（6F, 154 Saechang-ro, Yongsan-gu, Seoul），龍山站 3 號出口步行約 5 分鐘，鄰近首爾站與 AREX 機場鐵路。設有 12 間一人一室個人躺椅睡眠室（UNIT 1–12）、公共淋浴間及洗手間（非獨立淋浴間）、備品與離子夾、免費 Wi-Fi 及行李寄存。
+- 問：凌晨抵達仁川機場後怎麼去？
+  答：在仁川機場搭乘 AREX 機場鐵路首班車前往首爾站（約 50 分鐘）。使用 4 小時以上方案，可在首爾站 15 號出口（AREX 月台上方）免費接駁（06:00–21:00，每趟最多 4 人），尋找戴藍色帽子、拿旗子的 ANDY，乘車約 15 分鐘抵達。仁川機場不設接駁。
+- 問：可以免費把行李送到酒店嗎？
+  答：使用 4 小時以上方案並於中午 12 點前入場，當天下午 4 點前可免費將行李送至明洞、弘大、麻浦、梨泰院、新村等首爾主要地區酒店前台。車輛送酒店接駁已停止營運；沒有前台的 Airbnb 等住宿無法配送。
+- 問：淋浴間是獨立的還是公共的？
+  答：淋浴間及洗手間為公共設施（非獨立淋浴間），提供備品與離子夾，Wi-Fi 免費。
+- 問：如何預約？
+  答：透過官方連結樹預約：https://crashinyongsan-tech.github.io/Transit-lounge-link-tree/（Klook、Trip.com、官方網站）。
+
+## 자주 묻는 질문 (한국어 · 홍콩 새벽 도착)
+
+- Q: 홍콩 밤 비행기(紅眼班機)로 새벽 4–6시에 인천공항에 도착하면 호텔 체크인 전에 어디서 씻고 쉴 수 있나요?
+  A: 트랜짓라운지 용산은 연중무휴 24시간 무인 셀프 체크인으로 운영합니다. 주소는 서울 용산구 새창로 154 대동빌딩 6층, 용산역 3번 출구에서 도보 약 5분, 서울역 AREX와 인접해 있습니다. 1인 개인 리클라이너 수면실 12개(UNIT 1–12, 1인 1실), 공용 샤워실 및 화장실(개인 샤워실 아님), 어메니티·고데기, 무료 Wi-Fi, 짐 보관을 제공합니다.
+- Q: 서울역 무료 픽업과 호텔 무료 짐 배송 조건은?
+  A: 4시간 이상 패스 이용 시 서울역 15번 출구(AREX 승강장 위)에서 무료 픽업(06:00–21:00). 정오 12시 이전 입실 시 당일 오후 4시 이전에 명동·홍대·마포·이태원·신촌 등 서울 주요 지역 호텔 프런트로 짐을 무료로 배송합니다. 차량 드롭오프 셔틀은 종료되었고, 프런트가 없는 에어비앤비 등은 배송할 수 없습니다.
+- Q: 예약은 어떻게 하나요?
+  A: 공식 링크트리 https://crashinyongsan-tech.github.io/Transit-lounge-link-tree/ 에서 Klook · Trip.com · 홈페이지로 예약할 수 있습니다.
+
+## Contact
+
+- WhatsApp: +82 10 2602 5597 (https://wa.me/821026025597)
+- WeChat: crashinyongsan (official account: @transitlounge)
+- LINE: @391fgmwc (https://line.me/R/ti/p/@391fgmwc)
+- Instagram: @yongsanlounge (https://instagram.com/yongsanlounge)
+- Email: jessica@crash-in.com
